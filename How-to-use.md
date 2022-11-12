@@ -55,6 +55,6 @@ If you want to adjust log printing, set `log_level` to your desired level, eg: D
 
 If you want to save the program log to the computer, set `save log_to_file` to `1`, the program log file will be saved in the directory where the log is to be analyzed, and the log will still be printed to the console.
 
-If the current analysis does not have the part you want, please set `dynamic_load` to `1`, `extern.py` will be in the directory where exe file is located. You can deeply customize the log you want to analyze through extern.py .
+If the current analysis does not have the part you want, please set `dynamic_load` to `1`, `extern.py` will be in the directory where exe file is located. You can deeply customize the log you want to analyze through extern.py . Please refer to [How-to-customize](https://github.com/SilenceFall12138/log_too_for_qcom/wiki/How-to-customize) for more information.
 
 If you are debugging extern.py, please set `debug_mode` and `dynamic_load` to `1`. The program will only run your code, which will make it easier for you to debug.
