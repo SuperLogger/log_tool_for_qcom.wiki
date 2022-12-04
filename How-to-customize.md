@@ -2,7 +2,7 @@
 You must have a basic knowledge of python.
 
 # Custom Introduction
-You can customize your own log analysis content through the dictionary `extDataView`.
+You can customize your own log analysis content through the file `extern.py`.
 ```
 # -----------------------------------------------------------------------------
 # extern.py
@@ -63,6 +63,7 @@ idOrName = 'idOrName'
 regexFilter = 'regexFilter'
 summaryRegexFilter = 'summaryRegexFilter'
 
+# The log you want to get from qc log file should be placed here.
 xx_service_Filter = {
     #key DiagPacketType
     DEBUG_MSG:[
@@ -101,6 +102,8 @@ def demo_initial_analysis(current_qxlog:dir, re_str:str, re_result, analysis:lis
     analysis.append(len(analysis) + 1)
     logger.debug(str(analysis))
 
+# The log you want to grep should be configed by regular expression in list[0]
+# The callback function should be configed in list[1]
 xx_service_log_grep = [
     [r'xx=([0-9])', demo_initial_analysis],
     [r'xxxx=[0-9], xxxxxx=([0-9])', demo_initial_analysis]
